@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4b0090/chant/v1/juan/3
+seq: 3
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 附録失題詩戰士志敢決九家集注杜詩一三王兵馬使二角鷹注讚德賦抗六典之崇奧辨九籍之至言北堂書鈔九七失題文汝南召陵王申為郡五官掾太守有私財百事以委付之夫人郎君皆莫之知太守卒申以金銀悉還之人貴其節行北堂書鈔七七引應瑒集
+  hash: sha256:bdd4c7215a62761d955839e1a79c1b793dfc6b64a27faac1688dc3cce8c44f95
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4b0090_CHANT_003-1a.1-h}
+metadata:
+  title: 應瑒集二卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0090.xml
+hash: sha256:984fb9efadb2d278d1d4339e5cecb0c8fea910a4dfa45050c9d3248cca4ea041
